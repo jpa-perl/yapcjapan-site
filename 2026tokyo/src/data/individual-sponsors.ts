@@ -108,7 +108,7 @@ export const individualSponsors: readonly IndividualSponsor[] = [
   { name: "kenjihsmt", icon: noIcon },
   { name: "Shota Ito", url: "https://x.com/st_1t", icon: icon("shota-ito.jpg") },
   { name: "cat2koban", url: "https://x.com/cat2koban", icon: icon("cat2koban.jpg") },
-  { name: "kanufy", url: "https://x.com/makoga", icon: noIcon },
+  { name: "makoga", url: "https://x.com/makoga", icon: icon("makoga.jpg") },
   { name: "川上", url: "https://x.com/sho130", icon: noIcon },
   { name: "一野瀬翔吾", url: "https://x.com/shogo82148", icon: icon("member-928dd7ca.png") },
   { name: "do_aki", url: "https://x.com/do_aki", icon: icon("do-aki.jpg") },
