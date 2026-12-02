@@ -70,5 +70,9 @@ export const jobBoardItems = [
   { name: "株式会社SmartHR", url: "https://recruit.smarthr.co.jp/engineer/", banner: smarthrBanner },
   { name: "Tebiki株式会社", url: "https://techblog.tebiki.co.jp/", banner: tebikiBanner },
   { name: "タイムリープ株式会社", url: "https://timeleap.co.jp/recruit", banner: timeleapBanner },
-  { name: "株式会社クロステック・マネジメント（京都芸術大学）", banner: xtmBanner },
+  {
+    name: "株式会社クロステック・マネジメント（京都芸術大学）",
+    url: "https://hrmos.co/pages/xtm/jobs?category=2122975295845494784,2290828782634950656,2122975937770131456,2122975937770131457",
+    banner: xtmBanner,
+  },
 ] as const;
